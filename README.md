@@ -1,3 +1,34 @@
+# PowerCo SME Customer Churn Prediction
+
+## Business context
+PowerCo is a major utility provider serving small and medium-sized enterprises (SMEs).
+The energy market is changing fast: new competitors, flexible pricing models, clean energy
+alternatives and digital-first customer experiences are giving customers more choice.
+As a result, PowerCo is losing customers at a higher-than-average rate.
+
+## Business problem
+Is customer churn driven by **price sensitivity**, and can we **predict which customers
+are likely to leave** so PowerCo can act before they do?
+
+## Approach
+1. **EDA**: understand customer consumption, contracts, pricing and churn patterns
+2. **Feature engineering**: build price-change features (e.g. December vs. January off-peak prices)
+3. **Modeling**: train a Random Forest classifier to predict churn
+4. **Evaluation**: measure performance and identify the main churn drivers
+
+## Why it matters
+Retaining an existing customer is typically cheaper than acquiring a new one.
+An early-warning churn model lets the business target retention offers at
+at-risk customers instead of discounting for everyone.
+## Next steps
+- Hyperparameter tuning and cross-validation
+- Handling class imbalance
+- Testing other models (e.g. Gradient Boosting)
+
+## Author
+**Fatima EZ-Zahrae Rahmouni**: [LinkedIn link] ·
+
+
 # -BCG-EDA---Project-powerco-churn-prediction
 Customer churn prediction for an energy utility: EDA, feature engineering (price-change features) and a Random Forest classifier in Python.
 # PowerCo Customer Churn Prediction
@@ -50,10 +81,3 @@ Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · Jupyter
 | Precision | [..] |
 | Recall | [..] |
 
-## Next steps
-- Hyperparameter tuning and cross-validation
-- Handling class imbalance
-- Testing other models (e.g. Gradient Boosting)
-
-## Author
-**Fatima EZ-Zahrae Rahmouni**: [LinkedIn link] ·
